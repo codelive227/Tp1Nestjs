@@ -3,6 +3,7 @@ import { EmployeesService } from './employees.service';
 import { Prisma, Role } from '@prisma/client';
 import { UpdateEmployeeDto } from './dto/update-employee.dto';
 import { Throttle, SkipThrottle } from '@nestjs/throttler';
+import { DatabaseService } from '../database/database.service';
 
 
 @SkipThrottle()
